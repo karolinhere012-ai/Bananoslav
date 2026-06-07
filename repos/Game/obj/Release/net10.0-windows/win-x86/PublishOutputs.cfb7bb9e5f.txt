@@ -1,0 +1,8 @@
+C:\Users\Jakub\Desktop\exportGAME\Game.pdb
+C:\Users\Jakub\Desktop\exportGAME\background.png
+C:\Users\Jakub\Desktop\exportGAME\banana.png
+C:\Users\Jakub\Desktop\exportGAME\barrel.png
+C:\Users\Jakub\Desktop\exportGAME\monkey.png
+C:\Users\Jakub\Desktop\exportGAME\monkey.ico
+C:\Users\Jakub\Desktop\exportGAME\ost.wav
+C:\Users\Jakub\Desktop\exportGAME\Game.exe
